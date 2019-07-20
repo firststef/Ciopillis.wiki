@@ -52,7 +52,7 @@ Special Containers - CardContainer and HorizontalContainer extend the base class
 class CardContainer : public Container {};
 
 class HorizontalContainer : public Container
-{
+{https://github.com/firststef/Ciopillis/releases/new#
 public:
     enum AllocateType
     {
@@ -109,7 +109,7 @@ Owner& GetObjectUnderPoint(Vector2 point, Container& container, int& order)
     ...
 }
 
-//in version 0.1.0 this tries to search for a **potential** valid selectable object but when it reaches the order parameter it returns the found object  
+//in version 0.1.0 this tries to search for a potential valid selectable object but when it reaches the order parameter it returns the found object  
 Owner& GetSelectableObjectUnderPoint(Vector2 point, Container& container, int& order) 
 {
     ...
