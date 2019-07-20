@@ -109,7 +109,8 @@ Owner& GetObjectUnderPoint(Vector2 point, Container& container, int& order)
     ...
 }
 
-//in version 0.1.0 this tries to search for a potential valid selectable object but when it reaches the order parameter it returns the found object  
+//in version 0.1.0 this tries to search for a potential valid selectable object but when it reaches the order parameter it returns the found object
+//if both the parent and the child are selectable - the parent will have priority
 Owner& GetSelectableObjectUnderPoint(Vector2 point, Container& container, int& order) 
 {
     ...
