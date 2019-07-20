@@ -1,5 +1,3 @@
-# Core functionality
-
 The way that the engine handles input, computation and printing is shown in this snippet:
 
 ```c++
