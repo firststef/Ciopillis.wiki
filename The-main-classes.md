@@ -24,7 +24,7 @@ Another important class is **Container**, which holds a vector of **Owner** obje
 ```c++
 class Container : public GameObject {
 public:
-    **vector< Owner >             children;**
+    vector< Owner >             children;
 
     enum ContainerType {
         LOGICAL,// don't show this object or his children
