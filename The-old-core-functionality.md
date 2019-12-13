@@ -1,4 +1,4 @@
-The way that the engine handles input, computation and printing is shown in this snippet:
+The way that the engine handled input, computation and printing are shown in this snippet:
 
 ```c++
     while (!WindowShouldClose())
